@@ -31,3 +31,7 @@ Sin embargo, debido a la complejidad del proyecto, se optó por eliminar el comp
     ![image3](https://github.com/manperezca/quadruped-gas-detector/blob/main/multimedia/SOC2.jpg)
    
 
+  ## Objetivos:
+* Diseñar y realizar el montaje de un sistema capaz de alimentar y mober 8 servomotores de forma coherente, y así asimilar el comportamiento animal de un perro.
+* Implementar una aplicación web que tenga como objetivo controlar el movimiento del dispositivo mediante un elemento externo, como un celular, con la ayuda de un conexión unidireccional mediante una red WiFi.
+
