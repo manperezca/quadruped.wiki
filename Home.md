@@ -1,1 +1,1 @@
-![info](https://github.com/manperezca/quadruped/blob/main/multimedia/Imagenes/introduccion/Quadruped%20Dog%202.0.png)
+![info](https://github.com/manperezca/quadruped/blob/main/multimedia/Imagenes/introduccion/Infografia.png)
